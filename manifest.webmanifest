@@ -1,0 +1,1 @@
+{"name":"Core 学习工作台","short_name":"Core","start_url":"./","display":"standalone","background_color":"#f5f7fc","theme_color":"#235ff5","icons":[{"src":"./core.svg","sizes":"any","type":"image/svg+xml"},{"src":"./192.png","sizes":"192x192","type":"image/png"},{"src":"./512.png","sizes":"512x512","type":"image/png"}]}
